@@ -24,3 +24,14 @@ Each 41-second video teaches one practical task, uses a fictional example, and e
 Use approved local processes before delivering the pilot. Never place identifying participant or case records, accounts, credentials or other private information in this public repository.
 
 [WUM project portfolio](https://wum-advisory.vercel.app/#/projects)
+
+## Project relevancy and target population
+
+[![Planning relevancy](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FTeacher-Coaching-and-Practice-Lab%2Fmain%2Fvisuals%2Fgenerated%2Frelevancy.json)](visuals/generated/assessment.md)
+[![Planned SDG alignment](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FWUM-AdvisoryServices%2FTeacher-Coaching-and-Practice-Lab%2Fmain%2Fvisuals%2Fgenerated%2Fsdg.json)](visuals/project.json)
+
+![Planned target population by group. Planning categories and sources are in the demographic table.](visuals/generated/demographics.svg)
+
+[Demographic table and source](visuals/generated/demographics.md) · [Scoring and update guide](VISUALIZATION.md)
+
+Target groups and settings are planning assumptions pending field validation.
